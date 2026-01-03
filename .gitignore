@@ -1,0 +1,36 @@
+# 설정 파일 (민감한 정보 포함)
+client/lib/config/app_config.dart
+driver/lib/config/app_config.dart
+
+# Flutter/Dart
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/pubspec.lock
+**/build/
+**/.pub/
+
+# IDE
+**/.idea/
+**/*.iml
+**/.vscode/
+**/.vs/
+
+# OS
+**/.DS_Store
+**/Thumbs.db
+
+# 로그 파일
+**/*.log
+
+# 임시 파일
+**/*.swp
+**/*.swo
+**/*~
+
+# 환경 변수 파일
+**/.env
+**/.env.local
+**/.env.*.local
+
